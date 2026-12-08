@@ -1,0 +1,51 @@
+# Unity 6
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+/[Aa]ssets/[Ss]treamingAssets/aa*
+/[Aa]ssets/[Ss]treamingAssets/aa.meta
+
+# Assets meta not needed for generated
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+# IDE / solution
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.sln
+*.slnx
+*.suo
+*.user
+*.userprefs
+*.unityproj
+*.booproj
+.exe
+.pdb
+.mdb
+.vsconfig
+
+# Crash reports
+sysinfo.txt
+crashlytics-build.properties
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Secrets
+.env
+.env.*
+*.pfx
+*.pem
+*.key
+secrets*.json
